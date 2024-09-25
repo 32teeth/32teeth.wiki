@@ -1,1 +1,26 @@
-Welcome to the 32teeth wiki!
+[![32teeth's GitHub stats](https://streak-stats.demolab.com?user=32teeth&theme=swift&mode=weekly&border_radius=10&card_width=960)](https://git.io/streak-stats)
+
+## Short Bio
+
+Hi, my name is Eugene, on the internets I am also known as [32teeth](https://www.google.com/search?q=32teeth+eugene+andruszczenko).
+
+## Long Bio
+
+I am a seasoned professional with extensive experience in the technology industry, spanning nearly three decades. Throughout my career, I have honed my skills in hardware, software, middleware, firmware around customer centricity and experience, allowing me to tackle complex challenges with ease. As a 'gray hat' engineer, I possess a unique ability to lead diverse teams while always operating within legal and ethical boundaries. My passion for innovation and collaboration has led me to cultivate cultures of excellence, driving product development and surpassing user expectations. [Full bio](https://github.com/32teeth/32teeth/blob/main/BIO.md)
+
+### Links
+* [Full Bio](https://github.com/32teeth/32teeth/blob/main/BIO.md)
+* [Featured Work](https://github.com/32teeth/32teeth/blob/main/FEATURED.md)
+* [Merits](https://github.com/32teeth/32teeth/blob/main/MERITS.md)
+* [Projects](https://github.com/32teeth/32teeth/blob/main/PROJECTS.md)
+
+### Certifications
+
+| Project                             | Certification ID | Category     | Certification Date | License |
+|--|--|--|--|--|
+| [OpenRetroMGB](https://github.com/openretroMGB/OpenRetroMGB)                        | [CA000028](https://certification.oshwa.org/ca000028.html)        | Electronics  | May 21, 2023       |CC-BY-SA-4.0 license|
+| [RetroESP32-X](https://github.com/retro-esp32/RetroESP32-X)                          | [CA000030](https://certification.oshwa.org/ca000030.html)        | Electronics  | July 17, 2023      |CC-BY-SA-4.0 license|
+| [Moledcule Board](https://github.com/moledcule/board)                     | [CA000052](https://certification.oshwa.org/ca000052.html)        | Electronics  | August 29, 2024    |CC-BY-SA-4.0 license|
+| [Moledcule Plate](https://github.com/moledcule/plate)                     | [CA000053](https://certification.oshwa.org/ca000053.html)        | Electronics  | August 29, 2024    |CC-BY-SA-4.0 license|
+| [Moledcule Sanwa OBSF 30 LED PCB](https://github.com/moledcule/sanwa-obsf-30)     | [CA000051](https://certification.oshwa.org/ca000051.html)        | Electronics  | August 29, 2024    |CC-BY-SA-4.0 license|
+| [WiiController32u4](https://github.com/32teeth/WiiController32u4)                   | [CA000054](https://certification.oshwa.org/ca000054.html)        | Electronics  | August 29, 2024    |CC-BY-SA-4.0 license|
