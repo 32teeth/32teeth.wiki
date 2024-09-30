@@ -6,8 +6,10 @@
 
 [[ Featured Work | Featured ]]
 
-[[ Merits ]]
-
 [[ Projects ]]
 
 [[ Certifications ]]
+
+[[ Packages ]]
+
+[[ Merits ]]
