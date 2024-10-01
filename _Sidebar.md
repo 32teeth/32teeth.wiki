@@ -10,7 +10,7 @@
 
 [[ UX / UI Personal Projects | UXUI ]]
 
-[[ NPM Packages ]]
+[[ NPM Packages | Packages ]]
 
 [[ Certifications ]]
 
