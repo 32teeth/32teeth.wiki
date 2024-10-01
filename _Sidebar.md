@@ -8,6 +8,10 @@
 
 [[ Projects ]]
 
+[[ UX / UI Personal Projects | UXUI ]]
+
+[[ NPM Packages ]]
+
 [[ Certifications ]]
 
 [[ Packages ]]
